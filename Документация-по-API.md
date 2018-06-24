@@ -102,7 +102,7 @@ Response 401
 ## Проверка аккаунта на существование
 Можно проверить аккаунт на существование еще на этапе ввода данных клиентом. Для этого есть метод API для проверки данных по телефону и/или email. Для проверки необходимо прислать **GET**-запрос на адрес:
 ```
-GET http://localhost:8000/api/gamers/exists?api_key=awesomekey&email=email@example.com&phone=8(701)9998877
+GET http://newb24.next.kz/api/gamers/exists?api_key=awesomekey&email=email@example.com&phone=8(701)9998877
 ```
 
 В ответ придут данные:
