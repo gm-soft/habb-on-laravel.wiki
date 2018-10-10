@@ -1,0 +1,1 @@
+https://laracasts.com/discuss/channels/code-review/insert-data-during-migration
